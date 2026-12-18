@@ -1,0 +1,101 @@
+produto,categoria,setor,lote,data_validade,quantidade,custo_unitario
+Omeprazol 20mg 28 cápsulas,Antiácidos,Prateleira,L3692,2026-11-15,68,19.90
+Azitromicina 500mg 5 comprimidos,Antibióticos,Prateleira,L9462,2026-11-22,68,34.90
+Vitamina D 2000UI 30 cápsulas,Vitaminas,Prateleira,L1728,2026-12-11,18,39.90
+Hidroclorotiazida 25mg 30 comprimidos,Anti-hipertensivos,Prateleira,L9677,2026-12-12,29,9.90
+Hidroclorotiazida 25mg 30 comprimidos,Anti-hipertensivos,Prateleira,L4509,2026-12-23,51,9.90
+Ibuprofeno 400mg 20 comprimidos,Anti-inflamatórios,Prateleira,L8879,2026-12-31,4,22.90
+Hidroclorotiazida 25mg 30 comprimidos,Anti-hipertensivos,Prateleira,L3548,2026-12-31,31,9.90
+Hidroclorotiazida 25mg 30 comprimidos,Anti-hipertensivos,Prateleira,L7782,2027-01-02,50,9.90
+Colírio lubrificante 15ml,Oftálmicos,Prateleira,L5080,2027-01-04,9,28.90
+Paracetamol 750mg 16 comprimidos,Analgésicos,Prateleira,L8223,2027-01-10,45,14.50
+Glibenclamida 5mg 30 comprimidos,Antidiabéticos,Prateleira,L4252,2027-01-13,57,11.90
+Paracetamol 750mg 16 comprimidos,Analgésicos,Prateleira,L3934,2027-01-15,30,14.50
+Soro fisiológico 500ml,Soluções,Prateleira,L3080,2027-01-22,45,8.90
+Colírio lubrificante 15ml,Oftálmicos,Prateleira,L8217,2027-01-23,61,28.90
+Insulina NPH 100UI/ml 10ml,Antidiabéticos,Refrigerado,L1575,2027-01-26,24,42.90
+Metformina 850mg 30 comprimidos,Antidiabéticos,Prateleira,L6356,2027-01-28,53,16.90
+Vitamina D 2000UI 30 cápsulas,Vitaminas,Prateleira,L5005,2027-01-28,65,39.90
+Loratadina 10mg 12 comprimidos,Antialérgicos,Prateleira,L2779,2027-02-05,26,15.90
+Azitromicina 500mg 5 comprimidos,Antibióticos,Prateleira,L8381,2027-02-14,60,34.90
+Dipirona 500mg 20 comprimidos,Analgésicos,Prateleira,L7156,2027-02-16,54,12.90
+Insulina NPH 100UI/ml 10ml,Antidiabéticos,Refrigerado,L9780,2027-02-18,16,42.90
+Hidroclorotiazida 25mg 30 comprimidos,Anti-hipertensivos,Prateleira,L4341,2027-02-20,4,9.90
+Hidroclorotiazida 25mg 30 comprimidos,Anti-hipertensivos,Prateleira,L9689,2027-02-25,57,9.90
+Amoxicilina 500mg 21 cápsulas,Antibióticos,Prateleira,L9045,2027-02-26,13,38.90
+Vitamina D 2000UI 30 cápsulas,Vitaminas,Prateleira,L9269,2027-03-08,12,39.90
+Ibuprofeno 400mg 20 comprimidos,Anti-inflamatórios,Prateleira,L4244,2027-03-09,27,22.90
+Loratadina 10mg 12 comprimidos,Antialérgicos,Prateleira,L3301,2027-03-09,62,15.90
+Glibenclamida 5mg 30 comprimidos,Antidiabéticos,Prateleira,L6106,2027-03-14,50,11.90
+Losartana 50mg 30 comprimidos,Anti-hipertensivos,Prateleira,L6175,2027-03-19,79,18.90
+Dipirona 500mg 20 comprimidos,Analgésicos,Prateleira,L7264,2027-03-21,50,12.90
+Metformina 850mg 30 comprimidos,Antidiabéticos,Prateleira,L2849,2027-03-22,65,16.90
+Glibenclamida 5mg 30 comprimidos,Antidiabéticos,Prateleira,L3771,2027-03-23,16,11.90
+Azitromicina 500mg 5 comprimidos,Antibióticos,Prateleira,L4811,2027-03-25,46,34.90
+Soro fisiológico 500ml,Soluções,Prateleira,L6856,2027-03-26,41,8.90
+Amoxicilina 500mg 21 cápsulas,Antibióticos,Prateleira,L9771,2027-04-07,49,38.90
+Glibenclamida 5mg 30 comprimidos,Antidiabéticos,Prateleira,L1679,2027-04-11,37,11.90
+Ibuprofeno 400mg 20 comprimidos,Anti-inflamatórios,Prateleira,L2893,2027-04-17,34,22.90
+Dipirona 500mg 20 comprimidos,Analgésicos,Prateleira,L7177,2027-04-28,5,12.90
+Vitamina D 2000UI 30 cápsulas,Vitaminas,Prateleira,L5932,2027-05-07,20,39.90
+Azitromicina 500mg 5 comprimidos,Antibióticos,Prateleira,L2510,2027-05-14,48,34.90
+Azitromicina 500mg 5 comprimidos,Antibióticos,Prateleira,L3204,2027-05-16,65,34.90
+Paracetamol 750mg 16 comprimidos,Analgésicos,Prateleira,L2889,2027-05-24,59,14.50
+Omeprazol 20mg 28 cápsulas,Antiácidos,Prateleira,L6224,2027-06-02,19,19.90
+Amoxicilina 500mg 21 cápsulas,Antibióticos,Prateleira,L9363,2027-06-02,34,38.90
+Paracetamol 750mg 16 comprimidos,Analgésicos,Prateleira,L3887,2027-06-04,38,14.50
+Colírio lubrificante 15ml,Oftálmicos,Prateleira,L9070,2027-06-05,76,28.90
+Soro fisiológico 500ml,Soluções,Prateleira,L6167,2027-06-07,59,8.90
+Vitamina D 2000UI 30 cápsulas,Vitaminas,Prateleira,L1664,2027-06-09,10,39.90
+Ibuprofeno 400mg 20 comprimidos,Anti-inflamatórios,Prateleira,L4627,2027-06-09,58,22.90
+Ibuprofeno 400mg 20 comprimidos,Anti-inflamatórios,Prateleira,L6076,2027-06-14,70,22.90
+Loratadina 10mg 12 comprimidos,Antialérgicos,Prateleira,L2223,2027-06-17,6,15.90
+Hidroclorotiazida 25mg 30 comprimidos,Anti-hipertensivos,Prateleira,L2621,2027-06-23,17,9.90
+Loratadina 10mg 12 comprimidos,Antialérgicos,Prateleira,L5290,2027-07-03,4,15.90
+Dipirona 500mg 20 comprimidos,Analgésicos,Prateleira,L2183,2027-07-07,12,12.90
+Colírio lubrificante 15ml,Oftálmicos,Prateleira,L4111,2027-07-07,5,28.90
+Dipirona 500mg 20 comprimidos,Analgésicos,Prateleira,L4576,2027-07-13,10,12.90
+Losartana 50mg 30 comprimidos,Anti-hipertensivos,Prateleira,L9817,2027-08-05,28,18.90
+Dipirona 500mg 20 comprimidos,Analgésicos,Prateleira,L9190,2027-08-13,75,12.90
+Metformina 850mg 30 comprimidos,Antidiabéticos,Prateleira,L6185,2027-08-14,28,16.90
+Vitamina D 2000UI 30 cápsulas,Vitaminas,Prateleira,L6063,2027-08-20,74,39.90
+Ibuprofeno 400mg 20 comprimidos,Anti-inflamatórios,Prateleira,L9498,2027-08-26,67,22.90
+Azitromicina 500mg 5 comprimidos,Antibióticos,Prateleira,L8378,2027-08-28,44,34.90
+Dipirona 500mg 20 comprimidos,Analgésicos,Prateleira,L8736,2027-08-30,70,12.90
+Hidroclorotiazida 25mg 30 comprimidos,Anti-hipertensivos,Prateleira,L9493,2027-09-04,23,9.90
+Loratadina 10mg 12 comprimidos,Antialérgicos,Prateleira,L8240,2027-09-26,65,15.90
+Losartana 50mg 30 comprimidos,Anti-hipertensivos,Prateleira,L7447,2027-09-28,30,18.90
+Glibenclamida 5mg 30 comprimidos,Antidiabéticos,Prateleira,L9153,2027-10-06,27,11.90
+Ibuprofeno 400mg 20 comprimidos,Anti-inflamatórios,Prateleira,L2233,2027-10-11,59,22.90
+Glibenclamida 5mg 30 comprimidos,Antidiabéticos,Prateleira,L5035,2027-10-21,62,11.90
+Insulina NPH 100UI/ml 10ml,Antidiabéticos,Refrigerado,L8807,2027-10-25,69,42.90
+Paracetamol 750mg 16 comprimidos,Analgésicos,Prateleira,L9454,2027-10-26,53,14.50
+Colírio lubrificante 15ml,Oftálmicos,Prateleira,L7779,2027-11-04,53,28.90
+Ibuprofeno 400mg 20 comprimidos,Anti-inflamatórios,Prateleira,L7725,2027-11-07,51,22.90
+Dipirona 500mg 20 comprimidos,Analgésicos,Prateleira,L6082,2027-11-14,78,12.90
+Ibuprofeno 400mg 20 comprimidos,Anti-inflamatórios,Prateleira,L5410,2027-11-26,54,22.90
+Insulina NPH 100UI/ml 10ml,Antidiabéticos,Refrigerado,L1481,2027-11-30,35,42.90
+Azitromicina 500mg 5 comprimidos,Antibióticos,Prateleira,L1373,2027-12-02,6,34.90
+Soro fisiológico 500ml,Soluções,Prateleira,L2272,2027-12-14,55,8.90
+Losartana 50mg 30 comprimidos,Anti-hipertensivos,Prateleira,L2079,2027-12-18,70,18.90
+Soro fisiológico 500ml,Soluções,Prateleira,L5194,2027-12-26,24,8.90
+Vitamina D 2000UI 30 cápsulas,Vitaminas,Prateleira,L9699,2028-01-13,75,39.90
+Glibenclamida 5mg 30 comprimidos,Antidiabéticos,Prateleira,L6664,2028-01-21,71,11.90
+Loratadina 10mg 12 comprimidos,Antialérgicos,Prateleira,L6764,2028-01-24,12,15.90
+Hidroclorotiazida 25mg 30 comprimidos,Anti-hipertensivos,Prateleira,L1110,2028-01-31,50,9.90
+Loratadina 10mg 12 comprimidos,Antialérgicos,Prateleira,L8597,2028-02-11,43,15.90
+Glibenclamida 5mg 30 comprimidos,Antidiabéticos,Prateleira,L4889,2028-03-28,20,11.90
+Soro fisiológico 500ml,Soluções,Prateleira,L2214,2028-04-03,37,8.90
+Dipirona 500mg 20 comprimidos,Analgésicos,Prateleira,L3226,2028-04-05,53,12.90
+Dipirona 500mg 20 comprimidos,Analgésicos,Prateleira,L5654,2028-05-04,43,12.90
+Hidroclorotiazida 25mg 30 comprimidos,Anti-hipertensivos,Prateleira,L5988,2028-05-14,20,9.90
+Ibuprofeno 400mg 20 comprimidos,Anti-inflamatórios,Prateleira,L8900,2028-06-07,10,22.90
+Soro fisiológico 500ml,Soluções,Prateleira,L5191,2028-06-27,3,8.90
+Hidroclorotiazida 25mg 30 comprimidos,Anti-hipertensivos,Prateleira,L4969,2028-07-02,51,9.90
+Amoxicilina 500mg 21 cápsulas,Antibióticos,Prateleira,L9186,2028-07-08,76,38.90
+Insulina NPH 100UI/ml 10ml,Antidiabéticos,Refrigerado,L5509,2028-07-19,64,42.90
+Colírio lubrificante 15ml,Oftálmicos,Prateleira,L8722,2028-08-14,37,28.90
+Ibuprofeno 400mg 20 comprimidos,Anti-inflamatórios,Prateleira,L3070,2028-10-02,31,22.90
+Insulina NPH 100UI/ml 10ml,Antidiabéticos,Refrigerado,L6409,2028-11-04,51,42.90
+Paracetamol 750mg 16 comprimidos,Analgésicos,Prateleira,L1348,2028-11-27,78,14.50
+Azitromicina 500mg 5 comprimidos,Antibióticos,Prateleira,L1574,2028-12-02,4,34.90
